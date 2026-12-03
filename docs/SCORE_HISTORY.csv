@@ -1,0 +1,11 @@
+loop,label,visual_design,ia_navigation,dashboard_personalisation,learning_experience,exam_interface,review_analytics_data_accuracy,progress_visualisation_adaptive,accessibility_responsiveness,android_reliability_security,build_reproducibility_docs,total,notes
+1,Baseline verification (as-received V5.1.0 assets),10,11,9,7,7,6,6,4,3,3,66,"Dashboard state B unreachable (P0), mastery broken (P0), resume broken; 92/100 claim not reproducible"
+2,Data architecture and P0 bug fixes,10,11,10,7,7,9,7,4,3,3,71,"Diagnostic separation + canonical subjects + migration: 33/33 unit tests"
+3,Dashboard research and design,10,11,10,7,7,9,7,4,3,3,71,"Three concepts evaluated; Concept A selected; no implementation credit yet"
+4,Dashboard implementation (5 states),12,12,13,7,7,9,8,4,3,3,78,"All five states implemented and driven through real UI"
+5,Learning/navigation improvements,12,12,13,7,7,9,8,4,3,3,78,"Resume routing fix, plan/hero ownership fix, empty states"
+6,Progress analytics and revision,12,12,13,7,7,10,9,4,3,3,80,"Mastery/SRS/heatmap verified with real activity"
+7,Exam experience,12,12,13,7,9,10,9,4,3,3,82,"Timer + position persistence fixed and verified; resume card"
+8,Visual system and accessibility,13,13,13,8,9,10,9,4,3,3,85,"Design tokens, details-collapse, reduced motion, 360px/dark verified"
+9,Android project and hardening,13,13,13,8,9,10,9,4,4,4,87,"APK rebuilt/signed/verified; no-Gradle build proven; security audit"
+10,Final release verification,13,13,14,8,9,10,9,4,3,4,87,"Final 30/30 E2E; deliverables hashed; honest scoring maintained"
