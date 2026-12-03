@@ -1,0 +1,22 @@
+# Android / Gradle
+.gradle/
+build/
+build-nogradle/
+local.properties
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Release artifacts and secrets — never commit
+*.apk
+*.idsig
+*.keystore
+*.jks
+*.p12
+KEYSTORE_PASSWORD*
+
+# OS
+.DS_Store
+Thumbs.db
