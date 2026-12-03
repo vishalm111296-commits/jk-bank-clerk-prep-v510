@@ -57,7 +57,7 @@ zip -q -X -j "$BUILD/unsigned.apk" classes.dex
 
 echo '== [6/6] zipalign + sign =='
 if [ ! -f "$KEYSTORE" ]; then
-  mkdir -p "$(dirname "$KEYSTORE")")
+  mkdir -p "$(dirname "$KEYSTORE")"
   PW=$(head -c 18 /dev/urandom | base64 | tr -d '/+=')
   echo "$PW" > "$PASSFILE"
   keytool -genkeypair -keystore "$KEYSTORE" -alias jkprep-v510 -keyalg RSA -keysize 2048 \

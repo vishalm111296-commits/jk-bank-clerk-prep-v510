@@ -72,7 +72,7 @@ public class MainActivity extends Activity {
 
             @Override
             public void onReceivedSslError(WebView view, SslErrorHandler handler,
-                    android.net.http.SslError error) {
+                                           android.net.http.SslError error) {
                 handler.cancel(); // SECURITY: never proceed past a certificate error
             }
         });
