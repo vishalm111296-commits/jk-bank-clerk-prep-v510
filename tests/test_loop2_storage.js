@@ -134,5 +134,5 @@ T('legacy spread backup still valid', v.valid === true);
 const v2 = SM.validateBackup('this is not json');
 T('corrupt backup rejected', v2.valid === false);
 
-console.log('\nRESULT: ' + pass + ' passed, ' + fail + ' failed');
+console.log('\\nRESULT: ' + pass + ' passed, ' + fail + ' failed');
 process.exit(fail > 0 ? 1 : 0);
