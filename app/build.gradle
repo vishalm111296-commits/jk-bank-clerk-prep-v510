@@ -1,0 +1,38 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'net.buddyapps.jkbankprep'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId "net.buddyapps.jkbankprep.v2"
+        minSdk 26
+        targetSdk 36
+        versionCode 64
+        versionName "5.1.0"
+    }
+
+    // V5.1.0 keeps the original build profile: no signing config in the
+    // repository. Provide your own keystore (see BUILD_FROM_SOURCE.md):
+    //   signingConfigs { release { ... } }
+    // The officially delivered APK was signed with the documented rebuild key
+    // (download/signing/) because the original V5.0.0 key was unavailable.
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    // Java 8 is sufficient for this WebView shell (no AndroidX, no Kotlin).
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+dependencies {
+    // Intentionally empty: the app is a permission-free offline WebView shell.
+}
